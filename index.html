@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== HERO ===== -->
+    <header class="hero">
+      <nav class="navbar">
+        <img src="images/logo.png" alt="Netflix" class="logo" />
+        <div class="nav-buttons">
+          <select class="language">
+            <option>Türkçe</option>
+            <option>English</option>
+          </select>
+          <a href="#" class="btn btn-red btn-sm">Oturum Aç</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Sınırsız film, dizi ve çok daha fazlası</h1>
+        <h2>Her yerde izleyin. İstediğiniz zaman iptal edin.</h2>
+        <p>
+          İzlemeye hazır mısınız? Üye olmak ya da hesabınıza tekrar ulaşmak
+          için tek yapmanız gereken e-posta adresinizi girmek.
+        </p>
+        <form class="email-form" onsubmit="return false">
+          <input type="email" placeholder="E-posta adresi" required />
+          <button type="submit" class="btn btn-red btn-lg">Başlayın &gt;</button>
+        </form>
+      </div>
+    </header>
+
+    <!-- ===== OZELLIKLER ===== -->
+    <section class="feature">
+      <div class="feature-text">
+        <h2>Televizyonunuzda izleyin.</h2>
+        <p>
+          Smart TV, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray
+          oynatıcılar ve daha fazlasında seyredin.
+        </p>
+      </div>
+      <div class="feature-img tv">
+        <img src="images/tv.png" alt="Televizyon" />
+        <!-- Televizyon ekraninin icinde donen gorsel -->
+        <div class="tv-screen"></div>
+      </div>
+    </section>
+
+    <section class="feature reverse">
+      <div class="feature-text">
+        <h2>Çevrimdışı izlemek için içerikleri indirin.</h2>
+        <p>
+          En sevdiğiniz içerikleri kolayca kaydedin ve her zaman izleyecek bir
+          şeyleriniz olsun.
+        </p>
+      </div>
+      <div class="feature-img">
+        <img src="images/mobile.jpg" alt="Telefon" />
+      </div>
+    </section>
+
+    <section class="feature">
+      <div class="feature-text">
+        <h2>Her yerde izleyin.</h2>
+        <p>
+          Telefonda, tablette, bilgisayarda, televizyonda sınırsız film ve
+          dizi izleyin.
+        </p>
+      </div>
+      <div class="feature-img">
+        <img src="images/tv.png" alt="Cihazlar" />
+      </div>
+    </section>
+
+    <section class="feature reverse">
+      <div class="feature-text">
+        <h2>Çocuklarınız için profiller oluşturun.</h2>
+        <p>
+          Üyeliğinize dahil olan bu ücretsiz deneyimde çocuklarınız, sadece
+          onlara özel bir alanda sevdikleri karakterlerle maceralara atılsın.
+        </p>
+      </div>
+      <div class="feature-img">
+        <img src="images/child.png" alt="Çocuk profili" />
+      </div>
+    </section>
+
+    <!-- ===== SSS ===== -->
+    <section class="faq">
+      <h2>Sıkça Sorulan Sorular</h2>
+
+      <ul class="faq-list">
+        <li>
+          <details>
+            <summary>Netflix nedir?</summary>
+            <p>
+              Netflix; internete bağlı binlerce cihazda ödüllü diziler,
+              filmler, animeler, belgeseller ve daha fazlasını içeren geniş
+              bir arşiv sunan bir yayın hizmetidir.
+            </p>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>Netflix'in maliyeti nedir?</summary>
+            <p>
+              Netflix'i akıllı telefonunuzda, tabletinizde, Smart TV'nizde ve
+              bilgisayarınızda tek bir sabit aylık ücretle izleyin. Planlar
+              farklı fiyatlarla sunulur.
+            </p>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>Nerede izleyebilirim?</summary>
+            <p>
+              İstediğiniz yerde, istediğiniz zaman izleyin. Bilgisayarınızdan
+              web üzerinden ya da uygulamayı destekleyen her cihazdan anında
+              izlemeye başlayın.
+            </p>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>Nasıl iptal ederim?</summary>
+            <p>
+              Netflix esnektir. Sinir bozucu sözleşmeler ve taahhütler yok.
+              Hesabınızı iki tıklamayla çevrimiçi olarak kolayca iptal
+              edebilirsiniz.
+            </p>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary>Netflix'te ne izleyebilirim?</summary>
+            <p>
+              Netflix uzun metrajlı filmler, belgeseller, diziler, animeler,
+              ödüllü Netflix orijinal içerikleri ve daha fazlasını içeren
+              kapsamlı bir arşive sahiptir.
+            </p>
+          </details>
+        </li>
+      </ul>
+
+      <div class="faq-cta">
+        <p>
+          İzlemeye hazır mısınız? Üye olmak ya da hesabınıza tekrar ulaşmak
+          için tek yapmanız gereken e-posta adresinizi girmek.
+        </p>
+        <form class="email-form" onsubmit="return false">
+          <input type="email" placeholder="E-posta adresi" required />
+          <button type="submit" class="btn btn-red btn-lg">Başlayın &gt;</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <p class="footer-title">Sorularınız mı var? Yardım Merkezi sayfamızı ziyaret edin.</p>
+      <ul class="footer-links">
+        <li><a href="#">SSS</a></li>
+        <li><a href="#">Yardım Merkezi</a></li>
+        <li><a href="#">Hesap</a></li>
+        <li><a href="#">Medya Merkezi</a></li>
+        <li><a href="#">Yatırımcı İlişkileri</a></li>
+        <li><a href="#">İş İmkanları</a></li>
+        <li><a href="#">İzleme Yolları</a></li>
+        <li><a href="#">Kullanım Koşulları</a></li>
+        <li><a href="#">Gizlilik</a></li>
+        <li><a href="#">Çerez Tercihleri</a></li>
+        <li><a href="#">Kurumsal Bilgiler</a></li>
+        <li><a href="#">Bize Ulaşın</a></li>
+      </ul>
+      <select class="language">
+        <option>Türkçe</option>
+        <option>English</option>
+      </select>
+      <p class="disclaimer">
+        Bu sayfa HTML &amp; CSS pratiği için hazırlanmış bir eğitim klonudur;
+        Netflix ile bir bağlantısı yoktur ve form hiçbir yere veri göndermez.
+      </p>
+    </footer>
+  </body>
+</html>
